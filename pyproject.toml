@@ -1,0 +1,23 @@
+[project]
+name = "renda-shiny"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "shiny>=1.10.1",
+    "shinywidgets>=1.0.0",
+]
+
+[project.scripts]
+renda-shiny = "renda_shiny:main"
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
